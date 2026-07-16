@@ -34,7 +34,7 @@ Projeto de análise de acidentes de trânsito registrados pela Polícia Rodoviá
 ## 📊 Sobre os Dados
 
 - **Fonte**: Polícia Rodoviária Federal (PRF) — dados abertos de acidentes rodoviários, ano de referência 2025.
-- **Base auxiliar**: estimativa populacional por UF (IBGE, 2024), usada para calcular a métrica de risco relativo (envolvidos por 100 mil habitantes). Detalhes em: data/refs/README.md
+- **Base auxiliar**: estimativa populacional por UF (IBGE, 2024), usada para calcular a métrica de risco relativo (envolvidos por 100 mil habitantes). Detalhes em [`data/refs/README.md`](data/refs/README.md).
 - A base bruta **não está incluída neste repositório** por questão de tamanho de arquivo. Use o script `download.py` para obtê-la automaticamente.
 
 ---
@@ -80,6 +80,8 @@ Faz o tratamento completo da base e gera o arquivo final em `data/dados_processa
 
 > O Power BI Desktop está disponível gratuitamente apenas para Windows. Para visualizar o dashboard sem instalar o programa, consulte o PDF em `panel/acidentes_prf_2025.pdf`.
 
+> ⚠️ **Sobre o arquivo `.pbix`**: os dados já vêm carregados dentro do arquivo (modo Import), então ele abre e funciona normalmente em qualquer máquina, sem precisar do CSV local. A única exceção é se você clicar em **Atualizar (Refresh)** dentro do Power BI Desktop — nesse caso, ele vai tentar reler o CSV a partir do caminho original configurado na máquina de origem, e vai dar erro. Para atualizar com dados novos, rode o pipeline (`scripts/download.py` + `scripts/treat.py`) e reconecte a fonte em **Transformar Dados → Configurações da fonte de dados**, apontando para o caminho local do seu `data/dados_processados/acidentes_tratados.csv`.
+
 ---
 
 ## 📈 Dashboard
@@ -89,7 +91,7 @@ O dashboard possui duas páginas, navegáveis pelas abas na parte inferior do Po
 1. **Overview** — indicadores gerais (total de acidentes, envolvidos, óbitos, taxa de mortalidade, distribuição temporal e geográfica)
 2. **Detalhamento** — causas, perfil das vítimas, condição meteorológica e padrões por dia/horário
 
-A descrição completa de cada métrica está em: indicadores.md
+A descrição completa de cada métrica está em [`indicadores.md`](indicadores.md).
 
 ---
 
