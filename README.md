@@ -9,24 +9,25 @@ Projeto de análise de acidentes de trânsito registrados pela Polícia Rodoviá
 ```
 ├── Dashboard/
 │   ├── acidentes_prf_2025.pbix     # Dashboard Power BI
-│   └── acidentes_prf_2025.pdf      # Export estático do dashboard
-│
+|   ├── acidentes_prf_2025.pdf      # Export estático do dashboard
+│   └── indicadores.md               # Descrição de todas as métricas do dashboard
+|
 ├── data/
 │   ├── dados_brutos/          # CSV bruto baixado da PRF (não versionado)
 │   ├── dados_processados/     # CSV tratado, pronto para uso no dashboard
 │   └── refs/                  # Base auxiliar de população por UF (IBGE)
 │       ├── estimativa_dou_2024.pdf
-│       ├── populacao_uf.csv
+│       ├── populacao_uf_brasil.csv
 │       └── README.md
 │
+|── scripts/
+|    ├── analysis.py            # Exploração da base (duplicatas, granularidade)
+|    ├── download.py            # Baixa e extrai a base bruta da PRF
+|    └── treat.py                # Tratamento e geração da base final
+|
 ├── .gitattributes              # Define arquivos rastreados via Git LFS (.csv, .pbix)
-├── indicadores.md               # Descrição de todas as métricas do dashboard
 ├── README.md
-├── requirements.txt
-└── scripts/
-    ├── analysis.py            # Exploração da base (duplicatas, granularidade)
-    ├── download.py            # Baixa e extrai a base bruta da PRF
-    └── treat.py                # Tratamento e geração da base final
+└── requirements.txt
 ```
 
 ---
