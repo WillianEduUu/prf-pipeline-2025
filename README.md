@@ -20,7 +20,7 @@ Projeto de análise de acidentes de trânsito registrados pela Polícia Rodoviá
 │   ├── analysis.py            # Exploração da base (duplicatas, granularidade)
 │   └── treat.py                # Tratamento e geração da base final
 │
-├── panel/
+├── Dashboard/
 │   ├── acidentes_prf_2025.pbix     # Dashboard Power BI
 │   └── acidentes_prf_2025.pdf      # Export estático do dashboard
 │
@@ -76,9 +76,9 @@ Faz o tratamento completo da base e gera o arquivo final em `data/dados_processa
    ```bash
    python scripts/treat.py
    ```
-5. Abra `panel/acidentes_prf_2025.pbix` no **Power BI Desktop** (Windows) e atualize a fonte de dados apontando para `data/dados_processados/acidentes_tratados.csv`, caso o caminho local seja diferente.
+5. Abra `Dashboard/acidentes_prf_2025.pbix` no **Power BI Desktop** (Windows) e atualize a fonte de dados apontando para `data/dados_processados/acidentes_tratados.csv`, caso o caminho local seja diferente.
 
-> O Power BI Desktop está disponível gratuitamente apenas para Windows. Para visualizar o dashboard sem instalar o programa, consulte o PDF em `panel/acidentes_prf_2025.pdf`.
+> O Power BI Desktop está disponível gratuitamente apenas para Windows. Para visualizar o dashboard sem instalar o programa, consulte o PDF em `Dashboard/acidentes_prf_2025.pdf`.
 
 > ⚠️ **Sobre o arquivo `.pbix`**: os dados já vêm carregados dentro do arquivo (modo Import), então ele abre e funciona normalmente em qualquer máquina, sem precisar do CSV local. A única exceção é se você clicar em **Atualizar (Refresh)** dentro do Power BI Desktop — nesse caso, ele vai tentar reler o CSV a partir do caminho original configurado na máquina de origem, e vai dar erro. Para atualizar com dados novos, rode o pipeline (`scripts/download.py` + `scripts/treat.py`) e reconecte a fonte em **Transformar Dados → Configurações da fonte de dados**, apontando para o caminho local do seu `data/dados_processados/acidentes_tratados.csv`.
 
