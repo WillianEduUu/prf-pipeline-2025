@@ -1,0 +1,12 @@
+---------------------------------------------------------------------------------------------------
+Para construção do indicador 8 - RISCO RELATIVO POR ESTADO: dados do IBGE para a 
+população de cada UF.
+
+Fonte p/população de cada UF:
+
+IBGE – Estimativas da População Residente no Brasil e Unidades da Federação, com data de referência
+em 1º de julho de 2025.
+
+Link direto do PDF oficial: 
+https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf
+---------------------------------------------------------------------------------------------------
